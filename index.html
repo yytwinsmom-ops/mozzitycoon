@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>과일모찌 타이쿤</title>
+<meta name="claude:search" content="과일모찌 타이쿤은 손님이 주문한 과일모찌를 60초 안에 만들어 건네는 가게 운영 게임이에요. 재료 그릇을 눌러 모찌, 팥, 과일을 칸에 올리고 꾹 눌러 감싸면 완성돼요. 옛날 피처폰 붕어빵 타이쿤처럼 금속 작업판과 만화 같은 손님 캐릭터가 나오고, 효과음과 배경음악이 있어요.">
+<meta name="description" content="과일모찌 타이쿤">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+
+  <div id="hud">
+    <div class="hbox" id="coinBox">
+      <div class="coinRow"><img id="coinImg" class="spr" alt=""><b>₩<span id="money">0</span> / <span id="goal">1500</span></b></div>
+      <div id="goalBar"><div id="goalFill"></div></div>
+    </div>
+    <div class="hbox" id="lvBox">LV<span id="roundNum">1</span></div>
+    <div class="hbox" id="clock"><span id="time">60.0</span></div>
+    <button class="hbox" id="muteBtn" aria-label="소리 켜기/끄기">소리</button>
+  </div>
+
+  <div id="seats">
+    <div class="seat empty" id="seat0"></div>
+    <div class="seat empty" id="seat1"></div>
+  </div>
+
+  <div id="counter">
+    <div id="tray"></div>
+  </div>
+
+  <div id="board">
+    <div id="cells"></div>
+  </div>
+
+  <div id="shelf">
+    <div id="bowls"></div>
+  </div>
+
+  <div id="message"></div>
+
+  <div id="intro">
+    <div id="introStatus"><span>₩0</span><span>LV1</span></div>
+    <div id="introCusts"></div>
+    <div id="logoWrap">
+      <div id="logoSub">★ 추억의 가게 운영 게임 ★</div>
+      <div id="logo"><img src="logo.png" alt="과일모찌 타이쿤"></div>
+      <div id="logoFruits"></div>
+    </div>
+    <img id="introChef" class="spr" alt="">
+    <button id="introBtn">TOUCH TO START</button>
+    <div id="introCopy">모찌를 올리고, 팥을 얹고, 꾹 감싸요!</div>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <div id="overlayBox">
+      <div id="overlayIcon"></div>
+      <h2 id="overlayTitle"></h2>
+      <div id="overlayBody"></div>
+      <button id="overlayBtn"></button>
+    </div>
+  </div>
+</div>
+
+<script src="logic.js"></script>
+<script src="art.js"></script>
+<script src="sound.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
