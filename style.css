@@ -9,7 +9,7 @@
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; height: 100%; }
 /* 히피체 (디셋, SIL Open Font License 1.1). 게임에 쓰는 글자만 줄인 파일이에요: fonts/OFL-notice.txt 참고 */
-@font-face { font-family: "Hippie"; src: url("fonts/hippie.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Hippie"; src: url("hippie.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 body {
   background: #0d1014;
   font-family: "Hippie", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
