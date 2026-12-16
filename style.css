@@ -277,4 +277,4 @@ html, body { height: 100%; overflow: hidden; }
 body { background: #ffc4dc; }
 #game { position: absolute; left: 50%; top: 50%; width: 420px; max-width: none; height: 780px; min-height: 0; margin: 0;
   transform: translate(-50%, -50%) scale(var(--k, 1)); transform-origin: 50% 50%; }
-img#logoSub { display: block; width: 250px; height: auto; margin: 0 auto 4px; text-shadow: none; }
+img#logoSub { display: block; width: 210px; height: auto; margin: 0 auto 4px; text-shadow: none; }
